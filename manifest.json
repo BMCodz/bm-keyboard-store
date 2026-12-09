@@ -1,0 +1,12 @@
+{
+  "name": "BM Keyboard Official Store",
+  "author": "BMCodz",
+  "version": "1.0.0",
+  "baseUrl": "https://raw.githubusercontent.com/BMCodz/bm-keyboard-store/main/",
+  "themes": [
+    "themes/synthwave-highway.bmtheme.json"
+  ],
+  "fonts": [],
+  "sounds": [],
+  "stickers": []
+}
