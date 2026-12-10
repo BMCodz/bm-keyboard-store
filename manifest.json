@@ -4,7 +4,10 @@
   "version": "1.0.0",
   "baseUrl": "https://raw.githubusercontent.com/BMCodz/bm-keyboard-store/main/",
   "themes": [
-    "themes/synthwave-highway.bmtheme.json"
+    "themes/synthwave-highway.bmtheme.json",
+    "themes/pastel-dream.bmtheme.json",
+    "themes/sakura-blossom.bmtheme.json",
+    "themes/midnight-ocean.bmtheme.json"
   ],
   "fonts": [],
   "sounds": [],
